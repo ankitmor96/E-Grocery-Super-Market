@@ -68,7 +68,7 @@ Works on: ✔ Mobile ✔ Tablet ✔ Desktop
 
 🛠 Technologies Technology Purpose HTML5 Structure CSS3 Styling & Layout JavaScript Interactivity Google Fonts Typography Font Awesome / Icons Icons 📂 Project Structure portfolio/ │── index.html │── style.css │── script.js │── /images │ ├── hero-bg.jpg │ ├── portfolio1.jpg │ ├── blog1.jpg │ └── ... │── README.md
 
-⚙️ Installation & Setup 1️⃣ Clone the repository git clone (https://https://github.com/ankitmor96/E-Grocery-Super-Market/new/main?filename=README.md)
+⚙️ Installation & Setup 1️⃣ Clone the repository git clone (https://github.com/ankitmor96/E-Grocery-Super-Market/blob/main/README.md)
 
 2️⃣ Navigate into the project cd portfolio-website
 
